@@ -10,7 +10,7 @@ export const personal = {
   location: "Milton, Ontario, Canada",
   phone: "905-462-0948",
   email: "ashimnepal99@gmail.com",
-  linkedin: "https://www.linkedin.com/in/ashimnepal",
+  linkedin: "https://www.linkedin.com/in/ashim-n-678013137/",
   github: "https://github.com/ashimnepal",
   resumeUrl: "/AshimNepal-Resume.pdf",
   summary:
