@@ -1,4 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ashim Nepal — Interactive Portfolio
+
+A fully interactive, animated personal portfolio for Ashim Nepal (IT Support Specialist / Full-Stack Developer), built with Next.js App Router, TypeScript, Tailwind CSS v4, and Framer Motion. Deployed on Vercel.
+
+## Features
+
+- Animated hero with a typewriter role rotator and floating gradient blobs
+- Scroll-spy navbar with an animated active-link pill and mobile menu
+- Scroll-triggered reveal animations throughout (About, Skills, Experience, Projects, Education, Contact)
+- Animated stat counters, expandable experience timeline, and hover-interactive skill/project cards
+- Mailto-based contact form (no backend required) plus a copy-to-clipboard email shortcut
+- Downloadable resume (`/AshimNepal-Resume.pdf`) and Vercel Analytics wired in
+
+## Editing content
+
+All resume content (personal info, skills, experience, education, certifications, projects) lives in one place: [`src/data/resume.ts`](src/data/resume.ts). Update that file to change what's shown on the site — no need to touch the components.
+
+To replace the downloadable resume, swap the PDF at `public/AshimNepal-Resume.pdf` (keep the same filename, or update `personal.resumeUrl` in `src/data/resume.ts`).
 
 ## Getting Started
 
